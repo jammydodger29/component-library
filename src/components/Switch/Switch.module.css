@@ -1,0 +1,140 @@
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+
+  width: 100%;
+
+  cursor: pointer;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  background: var(--color-background);
+  color: var(--color-text);
+
+  padding: var(--space-4);
+
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.unboxed {
+  width: fit-content;
+  justify-content: flex-start;
+  gap: var(--space-2);
+
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.unboxed .content {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.unboxed .description {
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+}
+
+.switch:hover {
+  border-color: var(--color-secondary-hover);
+  background: var(--color-surface);
+}
+
+.unboxed:hover {
+  border-color: transparent;
+  background: transparent;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  font-weight: var(--font-weight-medium);
+}
+
+.description {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.control {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.track {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+
+  width: 2.75rem;
+  height: 1.5rem;
+
+  border-radius: var(--radius-pill);
+
+  background: var(--color-border);
+
+  transition:
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.thumb {
+  position: absolute;
+  left: 0.25rem;
+
+  width: 1rem;
+  height: 1rem;
+
+  border-radius: 999px;
+
+  background: var(--color-background);
+
+  transition: transform var(--transition-fast);
+}
+
+.input:checked + .track {
+  background: var(--color-success);
+}
+
+.input:checked + .track .thumb {
+  transform: translateX(1.25rem);
+}
+
+.input:focus-visible + .track {
+  outline: 2px solid var(--color-success);
+  outline-offset: 2px;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.disabled:hover {
+  border-color: var(--color-border);
+  background: var(--color-background);
+}
+
+.unboxed.disabled:hover {
+  border-color: transparent;
+  background: transparent;
+}

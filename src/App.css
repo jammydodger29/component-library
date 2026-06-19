@@ -1,0 +1,112 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+  display: grid;
+  gap: var(--space-6);
+}
+
+.appHeader h1 {
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+.appHeader p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+}
+
+.headerThemeSwitch {
+  margin-top: var(--space-4);
+  max-width: 420px;
+}
+
+.showcaseSection {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.showcaseSection h2 {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.cardGrid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 320px));
+}
+
+.cardGrid h3 {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.cardMeta {
+  margin-top: var(--space-3);
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.cardMeta p {
+  margin: 0;
+}
+
+.cardMeta span {
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+}
+
+.cardTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.cardBadge {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: grid;
+  place-items: center;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.cardStatus {
+  margin: 0;
+  color: var(--color-success);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.cardActions {
+  margin-top: var(--space-4);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.tableDemo {
+  width: 100%;
+  max-width: 100%;
+}
+
+.inputDemo {
+  width: 100%;
+  max-width: 420px;
+  display: grid;
+  gap: var(--space-4);
+}
